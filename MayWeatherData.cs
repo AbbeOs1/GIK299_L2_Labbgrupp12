@@ -36,6 +36,23 @@ namespace GIK299_L2_Labbgrupp12
         // ==========================================
 
         // TODO (Person B): US 5 – Beräkna mediantemperatur (använd Array.Copy & Array.Sort)
+        // US 5 – Beräknar och returnerar mediantemperaturen utan att ändra originalarrayen
+        public int CalculateMedian()
+        {
+            // 1. Skapa en ny tom array med samma längd som _temp (31 platser)
+            int[] tempCopy = new int[_temp.Length];
+
+            // 2. Kopiera över alla värden från _temp till tempCopy
+            Array.Copy(_temp, tempCopy, _temp.Length);
+
+            // 3. Sortera kopian i stigande ordning (från lägsta till högsta temperatur)
+            Array.Sort(tempCopy);
+
+            // 4. Hämta det mittersta värdet (31 / 2 = 15, vilket är det 16:e elementet)
+            int median = tempCopy[tempCopy.Length / 2];
+
+            return median;
+        }
         // TODO (Person B): US 6 – Sortera stigande/fallande med bibehållet dagnummer
         // TODO (Person B): US 7 – Filtrera dagar över angivet tröskelvärde
         // TODO (Person B): US 8 – Visa specifik dag + dag före och efter (hantera 1 och 31 maj)
