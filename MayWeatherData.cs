@@ -10,9 +10,9 @@ namespace GIK299_L2_Labbgrupp12
         // Konstruktor som fyller arrayen direkt när objektet skapas i Main
         public MayWeatherData()
         {
-            // Motivering: Vi genererar slumpmässiga heltal mellan 0 och 30 grader med Random
-            // för att snabbt få realistiska och varierande majtemperaturer (inklusive dubbletter
-            // som testar gränsfallen i US 3, 4 och 9) utan manuell inmatning.
+            /* Motivering: Vi genererar slumpmässiga heltal mellan 0 och 30 grader med Random
+            för att snabbt få realistiska och varierande majtemperaturer (inklusive dubbletter
+            som testars i US 3, 4 och 9) utan manuell inmatning. */
             Random random = new Random();
 
             for (int i = 0; i < _temp.Length; i++)
@@ -21,11 +21,18 @@ namespace GIK299_L2_Labbgrupp12
             }
         }
 
-        // ==========================================
-        // Aso: Metoder för User Story 1–4
-        // ==========================================
+        // ---------------------------------
+        // Aso: Metoder för User Story 1–4 
+        // ---------------------------------
 
-        // TODO (Person A): US 1 – Lista samtliga dagar
+        // User 1. Här listas samtliga dagar
+        public void ListTemperatures() // Jag använde mig av en public för att kunna anropa metoden utanför klassen och en void för att den inte behöver returnera ett värde.
+        {
+            for (int i = 0; i < _temp.Length; i++) // Använder en for-loop för att kunna komma åt varje temperatur via index och visa motsvarande dagnummer.
+            {
+                Console.WriteLine((i + 1) + " maj: " + _temp[i] + " °C"); 
+            }
+        }
         // TODO (Person A): US 2 – Beräkna medeltemperatur (glöm inte (double)sum / _temp.Length)
         // TODO (Person A): US 3 – Hitta högsta temperatur (visa alla dagar vid delad maxtemp)
         // TODO (Person A): US 4 – Hitta lägsta temperatur (visa alla dagar vid delad mintemp)

@@ -8,8 +8,9 @@
 
 ---
 
-## Asos delar (US 1 till 4)
-* *(Fylls i av Aso)*
+## Asos delar (User 1 - 4)
+* **User 1**. Jag valde att använda mig av en public void-metod, eftersom metoden ska kunna anropas utanför klassen och inte behöver returnera något värde. Sedan valde jag att använda mig av en for-loop för att kunna komma åt varje temperatur via index och visa motsvarande dagnummer, vilket är enklare än med en foreach-loop eftersom den inte ger direkt tillgång till index.
+* **User 2** 
 
 ---
 

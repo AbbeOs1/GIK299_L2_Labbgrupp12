@@ -32,8 +32,8 @@ namespace GIK299_L2_Labbgrupp12
                 switch (choice)
                 {
                     case "1":
-                        // TODO (Aso): US 1
-                        Console.WriteLine("US 1 är inte kopplad ännu.");
+                        // Här anropar jag metoden som listar alla dagar med temperaturer för maj månad.
+                        weatherData.ListTemperatures();
                         break;
 
                     case "2":
