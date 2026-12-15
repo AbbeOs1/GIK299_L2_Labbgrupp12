@@ -58,8 +58,9 @@ namespace GIK299_L2_Labbgrupp12
 
                     case "6":
                         // TODO (Abshir): US 6
-                        Console.WriteLine("US 6 är inte kopplad ännu.");
-                        break;
+                        case "6":
+                            weatherData.SortAndDisplayTemperatures();
+                            break;
 
                     case "7":
                         // TODO (Abshir): US 7
