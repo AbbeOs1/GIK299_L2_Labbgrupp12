@@ -100,8 +100,38 @@ namespace GIK299_L2_Labbgrupp12
                 Console.WriteLine($"{days[i]} maj: {tempCopy[i]} °C");
             }
         }
-        // TODO (Person B): US 7 – Filtrera dagar över angivet tröskelvärde
+        // US 7: Filtrerar och visar alla dagar med temperatur över angivet tröskelvärde
+        public void FilterDaysAboveThreshold()
+        {
+            Console.Write("Ange lägsta temperaturgräns (°C): ");
+            string input = Console.ReadLine();
+
+            if (!int.TryParse(input, out int threshold))
+            {
+                Console.WriteLine("Ogiltig inmatning. Ange ett heltal.");
+                return;
+            }
+
+            Console.WriteLine($"\n--- Dagar i maj med temperatur över {threshold} °C ---");
+            bool foundAny = false;
+
+            for (int i = 0; i < _temp.Length; i++)
+            {
+                if (_temp[i] > threshold)
+                {
+                    Console.WriteLine($"{i + 1} maj: {_temp[i]} °C");
+                    foundAny = true;
+                }
+            }
+
+            if (!foundAny)
+            {
+                Console.WriteLine($"Inga dagar i maj hade en temperatur över {threshold} °C.");
+            }
+        }
         // TODO (Person B): US 8 – Visa specifik dag + dag före och efter (hantera 1 och 31 maj)
+        
+        
         // TODO (Person B): US 9 – Hitta vanligast förekommande temperatur (visa alla vid delad plats)
     }
 }
