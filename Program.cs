@@ -50,13 +50,13 @@ namespace GIK299_L2_Labbgrupp12
                         // TODO (Aso): US 4
                         Console.WriteLine("US 4 är inte kopplad ännu.");
                         break;
-
+                    
+                        // TODO (Abshir): US 5
                     case "5":
                         int median = weatherData.CalculateMedian();
                         Console.WriteLine($"Mediantemperaturen i maj är: {median} °C");
                         break;
-
-                    case "6":
+                    
                         // TODO (Abshir): US 6
                         case "6":
                             weatherData.SortAndDisplayTemperatures();
