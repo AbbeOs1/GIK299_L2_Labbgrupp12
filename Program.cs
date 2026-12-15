@@ -61,11 +61,11 @@ namespace GIK299_L2_Labbgrupp12
                         case "6":
                             weatherData.SortAndDisplayTemperatures();
                             break;
-
-                    case "7":
+                        
                         // TODO (Abshir): US 7
-                        Console.WriteLine("US 7 är inte kopplad ännu.");
-                        break;
+                        case "7":
+                            weatherData.FilterDaysAboveThreshold();
+                            break;
 
                     case "8":
                         // TODO (Abshir): US 8
