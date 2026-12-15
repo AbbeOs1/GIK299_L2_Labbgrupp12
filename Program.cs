@@ -66,11 +66,11 @@ namespace GIK299_L2_Labbgrupp12
                         case "7":
                             weatherData.FilterDaysAboveThreshold();
                             break;
-
-                    case "8":
+                        
                         // TODO (Abshir): US 8
-                        Console.WriteLine("US 8 är inte kopplad ännu.");
-                        break;
+                        case "8":
+                            weatherData.DisplaySpecificDayWithNeighbors();
+                            break;
 
                     case "9":
                         // TODO (Abshir): US 9

@@ -129,8 +129,46 @@ namespace GIK299_L2_Labbgrupp12
                 Console.WriteLine($"Inga dagar i maj hade en temperatur över {threshold} °C.");
             }
         }
-        // TODO (Person B): US 8 – Visa specifik dag + dag före och efter (hantera 1 och 31 maj)
         
+        // US 8: Visar temperaturen för en vald dag samt dagen före och dagen efter
+        public void DisplaySpecificDayWithNeighbors()
+        {
+            Console.Write("Ange vilken dag i maj du vill söka efter (1-31): ");
+            string input = Console.ReadLine();
+
+            if (!int.TryParse(input, out int day) || day < 1 || day > _temp.Length)
+            {
+                Console.WriteLine("Ogiltig inmatning. Ange ett heltal mellan 1 och 31.");
+                return;
+            }
+
+            int index = day - 1; // Konverterar dagnummer (1-31) till arrayindex (0-30)
+
+            Console.WriteLine($"\n--- Temperaturinformation för {day} maj ---");
+
+            // Kontrollera gränsfallet 1 maj (ingen dag före)
+            if (day == 1)
+            {
+                Console.WriteLine("Dag före: Det finns ingen dag före 1 maj i denna mätperiod.");
+            }
+            else
+            {
+                Console.WriteLine($"Dag före ({day - 1} maj): {_temp[index - 1]} °C");
+            }
+
+            // Vald dag
+            Console.WriteLine($"Vald dag ({day} maj): {_temp[index]} °C");
+
+            // Kontrollera gränsfallet 31 maj (ingen dag efter)
+            if (day == _temp.Length)
+            {
+                Console.WriteLine("Dag efter: Det finns ingen dag efter 31 maj i denna mätperiod.");
+            }
+            else
+            {
+                Console.WriteLine($"Dag efter ({day + 1} maj): {_temp[index + 1]} °C");
+            }
+        }
         
         // TODO (Person B): US 9 – Hitta vanligast förekommande temperatur (visa alla vid delad plats)
     }
