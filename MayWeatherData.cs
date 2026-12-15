@@ -35,7 +35,6 @@ namespace GIK299_L2_Labbgrupp12
         // Abshir: Metoder för User Story 5–9
         // ==========================================
 
-        // TODO (Person B): US 5 – Beräkna mediantemperatur (använd Array.Copy & Array.Sort)
         // US 5 – Beräknar och returnerar mediantemperaturen utan att ändra originalarrayen
         public int CalculateMedian()
         {
@@ -53,7 +52,54 @@ namespace GIK299_L2_Labbgrupp12
 
             return median;
         }
-        // TODO (Person B): US 6 – Sortera stigande/fallande med bibehållet dagnummer
+        
+        // US 6 – Sorterar och visar temperaturerna stigande eller fallande med bibehållet dagnummer
+        public void SortAndDisplayTemperatures()
+        {
+            Console.WriteLine("Välj sorteringsordning:");
+            Console.WriteLine("1. Stigande (lägsta temperatur först)");
+            Console.WriteLine("2. Fallande (högsta temperatur först)");
+            Console.Write("Ditt val (1 eller 2): ");
+            string choice = Console.ReadLine();
+
+            if (choice != "1" && choice != "2")
+            {
+                Console.WriteLine("Ogiltigt val. Ange 1 för stigande eller 2 för fallande.");
+                return;
+            }
+
+            // 1. Skapa två parallella arrayer så att originalet _temp inte ändras
+            int[] tempCopy = new int[_temp.Length];
+            int[] days = new int[_temp.Length];
+
+            Array.Copy(_temp, tempCopy, _temp.Length);
+
+            for (int i = 0; i < days.Length; i++)
+            {
+                days[i] = i + 1; // Dag 1 till 31
+            }
+
+            // 2. Sortera temperaturerna stigande och låt dagnumren följa med automatiskt
+            Array.Sort(tempCopy, days);
+
+            // 3. Om användaren valde fallande (2), vänd på båda arrayerna
+            if (choice == "2")
+            {
+                Array.Reverse(tempCopy);
+                Array.Reverse(days);
+                Console.WriteLine("\n--- Temperaturer sorterade i fallande ordning ---");
+            }
+            else
+            {
+                Console.WriteLine("\n--- Temperaturer sorterade i stigande ordning ---");
+            }
+
+            // 4. Skriv ut resultatet med rätt dagnummer bredvid varje temperatur
+            for (int i = 0; i < tempCopy.Length; i++)
+            {
+                Console.WriteLine($"{days[i]} maj: {tempCopy[i]} °C");
+            }
+        }
         // TODO (Person B): US 7 – Filtrera dagar över angivet tröskelvärde
         // TODO (Person B): US 8 – Visa specifik dag + dag före och efter (hantera 1 och 31 maj)
         // TODO (Person B): US 9 – Hitta vanligast förekommande temperatur (visa alla vid delad plats)
