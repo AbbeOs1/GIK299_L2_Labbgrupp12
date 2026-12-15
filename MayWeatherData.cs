@@ -25,7 +25,7 @@ namespace GIK299_L2_Labbgrupp12
         // Aso: Metoder för User Story 1–4 
         // ---------------------------------
 
-        // User 1. Här listas samtliga dagar
+        // User story 1. Här listas samtliga dagar
         public void ListTemperatures() // Jag använde mig av en public för att kunna anropa metoden utanför klassen och en void för att den inte behöver returnera ett värde.
         {
             for (int i = 0; i < _temp.Length; i++) // Använder en for-loop för att kunna komma åt varje temperatur via index och visa motsvarande dagnummer.
@@ -33,7 +33,23 @@ namespace GIK299_L2_Labbgrupp12
                 Console.WriteLine((i + 1) + " maj: " + _temp[i] + " °C"); 
             }
         }
-        // TODO (Person A): US 2 – Beräkna medeltemperatur (glöm inte (double)sum / _temp.Length)
+        // User story 2. Beräkna medeltemperaturen.
+        // Använder public för att metoden ska kunna anropas utanför klassen och double eftersom medeltemperaturen kan innehålla decimaler.
+        public double CalculateAvgValTemp()
+        {
+            // Skapar en variabel med startvärdet 0 för att lagra summan.
+            int summa = 0;
+            /* Valde foreach eftersom jag endast behöver temperaturernas värden
+            och inte deras index. */
+            foreach (int temp in _temp)
+            { 
+                // Adderar varje temperatur till den tidigare summan.
+                summa = summa + temp;
+            }
+            /* Omvandlar summa till double för att inte förlora decimalerna vid divisionen.
+            Returnerar sedan det beräknade medelvärdet. */
+            return (double)summa / _temp.Length;
+        }
         // TODO (Person A): US 3 – Hitta högsta temperatur (visa alla dagar vid delad maxtemp)
         // TODO (Person A): US 4 – Hitta lägsta temperatur (visa alla dagar vid delad mintemp)
 

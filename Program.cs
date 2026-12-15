@@ -37,8 +37,9 @@ namespace GIK299_L2_Labbgrupp12
                         break;
 
                     case "2":
-                        // TODO (Aso): US 2
-                        Console.WriteLine("US 2 är inte kopplad ännu.");
+                        // 
+                        double medelvärde = weatherData.CalculateAvgValTemp(); // Anropar metoden och sparar det returnerade värdet i variabeln medelvärde.
+                        Console.WriteLine("Medeltemperaturen i maj är: " + medelvärde + " °C"); // Skriver ut medeltemperaturen för användaren.
                         break;
 
                     case "3":
