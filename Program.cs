@@ -71,11 +71,11 @@ namespace GIK299_L2_Labbgrupp12
                         case "8":
                             weatherData.DisplaySpecificDayWithNeighbors();
                             break;
-
-                    case "9":
+                            
                         // TODO (Abshir): US 9
-                        Console.WriteLine("US 9 är inte kopplad ännu.");
-                        break;
+                        case "9":
+                            weatherData.DisplayMostFrequentTemperature();
+                            break;
 
                     case "0":
                         isRunning = false;

@@ -170,6 +170,74 @@ namespace GIK299_L2_Labbgrupp12
             }
         }
         
-        // TODO (Person B): US 9 – Hitta vanligast förekommande temperatur (visa alla vid delad plats)
+        // US 9: Hittar och visar den eller de temperaturer som förekommer flest gånger i maj
+        public void DisplayMostFrequentTemperature()
+        {
+            int[] frequencies = new int[_temp.Length];
+            int maxCount = 0;
+
+            // 1. Räkna frekvensen för varje plats i arrayen
+            for (int i = 0; i < _temp.Length; i++)
+            {
+                int count = 0;
+                for (int j = 0; j < _temp.Length; j++)
+                {
+                    if (_temp[j] == _temp[i])
+                    {
+                        count++;
+                    }
+                }
+
+                frequencies[i] = count;
+
+                if (count > maxCount)
+                {
+                    maxCount = count;
+                }
+            }
+
+            Console.WriteLine("\n--- Vanligast förekommande temperatur i maj ---");
+
+            // 2. Gränsfall: Ingen temperatur förekommer mer än en gång
+            if (maxCount <= 1)
+            {
+                Console.WriteLine("Ingen temperatur förekommer mer än en gång under månaden.");
+                return;
+            }
+
+            // 3. Samla och skriv ut samtliga temperaturer som uppnår maxCount (utan dubbletter i utskriften)
+            Console.WriteLine($"Högsta antal förekomster: {maxCount} dagar");
+            Console.Write("Vanligaste temperatur(er): ");
+
+            bool firstPrinted = true;
+            for (int i = 0; i < _temp.Length; i++)
+            {
+                if (frequencies[i] == maxCount)
+                {
+                    // Kontrollera om vi redan har skrivit ut just denna temperatur tidigare i loopen
+                    bool alreadyPrinted = false;
+                    for (int k = 0; k < i; k++)
+                    {
+                        if (_temp[k] == _temp[i])
+                        {
+                            alreadyPrinted = true;
+                            break;
+                        }
+                    }
+
+                    if (!alreadyPrinted)
+                    {
+                        if (!firstPrinted)
+                        {
+                            Console.Write(", ");
+                        }
+                        Console.Write($"{_temp[i]} °C");
+                        firstPrinted = false;
+                    }
+                }
+            }
+            Console.WriteLine();
+        }
+        
     }
 }
