@@ -13,18 +13,21 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="eeeb52f9-d3f8-44e5-bfe7-aacbc8f515e2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.GIK299_L2_Labbgrupp12.dir/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.idea.GIK299_L2_Labbgrupp12.dir/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MayWeatherData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MayWeatherData.cs" afterDir="false" />
-    </list>
+    <list default="true" id="eeeb52f9-d3f8-44e5-bfe7-aacbc8f515e2" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="DpaMonitoringSettings">
+    <option name="firstShow" value="false" />
+  </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory"><![CDATA[{
@@ -39,6 +42,69 @@
     "accountId": "d51ee70b-92de-4e67-9af1-290470fbda5d"
   }
 }]]></component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="mock:///Users/abbeo/RiderProjects/GIK299_L2_Labbgrupp12/Program.cs" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000023645547866" />
+      <entry key="MS500" value="1.0749462446119444" />
+      <entry key="S2" value="1.5232237740187209" />
+      <entry key="S5" value="1.7717470670880404" />
+      <entry key="S10" value="1.8785193944700302" />
+      <entry key="S30" value="2.06879494339334" />
+      <entry key="S60" value="2.8602449228084614" />
+      <entry key="M2" value="4.473385762091685" />
+      <entry key="M5" value="6.62083236188141" />
+      <entry key="M10" value="7.687826737537187" />
+      <entry key="M15" value="8.095426529236537" />
+      <entry key="M30" value="8.532123972167941" />
+      <entry key="H1" value="8.762028912088219" />
+      <entry key="H2" value="8.879988701434396" />
+      <entry key="H4" value="8.939735693129261" />
+      <entry key="D1" value="8.989919834291545" />
+      <entry key="W1" value="8.998559089402223" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.965938445260661" />
+      <entry key="MS500" value="1.0663946797640285" />
+      <entry key="S2" value="1.518599067399626" />
+      <entry key="S5" value="1.769344267339521" />
+      <entry key="S10" value="1.8771991053166932" />
+      <entry key="S30" value="2.068273247911998" />
+      <entry key="S60" value="2.859796519413547" />
+      <entry key="M2" value="4.472968057523769" />
+      <entry key="M5" value="6.620561674536466" />
+      <entry key="M10" value="7.687665588808234" />
+      <entry key="M15" value="8.095312519176877" />
+      <entry key="M30" value="8.532063442003562" />
+      <entry key="H1" value="8.761997718773033" />
+      <entry key="H2" value="8.879972866608169" />
+      <entry key="H4" value="8.939727715394586" />
+      <entry key="D1" value="8.989918496224215" />
+      <entry key="W1" value="8.998558898042054" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 0,
   "fromUser": false
@@ -58,10 +124,9 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "Abshur",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -105,6 +170,7 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -119,6 +185,9 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="lagd till US 5 CalculateMedian method" />
+    <MESSAGE value="unsaved changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="unsaved changes" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

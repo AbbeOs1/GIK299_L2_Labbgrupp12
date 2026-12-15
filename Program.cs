@@ -1,10 +1,92 @@
-﻿namespace GIK299_L2_Labbgrupp12;
+﻿using System;
 
-class Program
+namespace GIK299_L2_Labbgrupp12
 {
-    static void Main(string[] args)
+    class Program
     {
-        MayWeatherData weatherData = new MayWeatherData();
-        Console.WriteLine("Maj månads temperaturdata är laddad!");
+        static void Main(string[] args)
+        {
+            MayWeatherData weatherData = new MayWeatherData();
+            bool isRunning = true;
+
+            while (isRunning)
+            {
+                Console.WriteLine("\n==========================================");
+                Console.WriteLine("   DISAS TEMPERATURANALYS - MAJ MÅNAD");
+                Console.WriteLine("==========================================");
+                Console.WriteLine("1. Lista samtliga dagar och temperaturer");
+                Console.WriteLine("2. Visa medeltemperatur");
+                Console.WriteLine("3. Visa högsta temperatur");
+                Console.WriteLine("4. Visa lägsta temperatur");
+                Console.WriteLine("5. Visa mediantemperatur");
+                Console.WriteLine("6. Sortera temperaturer (stigande/fallande)");
+                Console.WriteLine("7. Filtrera dagar över tröskelvärde");
+                Console.WriteLine("8. Sök specifik dag (inkl. dag före/efter)");
+                Console.WriteLine("9. Visa vanligast förekommande temperatur");
+                Console.WriteLine("0. Avsluta programmet");
+                Console.Write("\nVälj ett alternativ (0-9): ");
+
+                string choice = Console.ReadLine();
+                Console.WriteLine();
+
+                switch (choice)
+                {
+                    case "1":
+                        // TODO (Aso): US 1
+                        Console.WriteLine("US 1 är inte kopplad ännu.");
+                        break;
+
+                    case "2":
+                        // TODO (Aso): US 2
+                        Console.WriteLine("US 2 är inte kopplad ännu.");
+                        break;
+
+                    case "3":
+                        // TODO (Aso): US 3
+                        Console.WriteLine("US 3 är inte kopplad ännu.");
+                        break;
+
+                    case "4":
+                        // TODO (Aso): US 4
+                        Console.WriteLine("US 4 är inte kopplad ännu.");
+                        break;
+                    
+                        // TODO (Abshir): US 5
+                    case "5":
+                        int median = weatherData.CalculateMedian();
+                        Console.WriteLine($"Mediantemperaturen i maj är: {median} °C");
+                        break;
+                    
+                        // TODO (Abshir): US 6
+                        case "6":
+                            weatherData.SortAndDisplayTemperatures();
+                            break;
+
+                    case "7":
+                        // TODO (Abshir): US 7
+                        Console.WriteLine("US 7 är inte kopplad ännu.");
+                        break;
+
+                    case "8":
+                        // TODO (Abshir): US 8
+                        Console.WriteLine("US 8 är inte kopplad ännu.");
+                        break;
+
+                    case "9":
+                        // TODO (Abshir): US 9
+                        Console.WriteLine("US 9 är inte kopplad ännu.");
+                        break;
+
+                    case "0":
+                        isRunning = false;
+                        Console.WriteLine("Avslutar programmet. Hejdå!");
+                        break;
+
+                    default:
+                        Console.WriteLine("Ogiltigt val! Ange en siffra mellan 0 och 9.");
+                        break;
+                }
+            }
+        }
     }
 }
