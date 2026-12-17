@@ -78,7 +78,37 @@ namespace GIK299_L2_Labbgrupp12
                 }
             }
         }
-        // TODO (Person A): US 4 – Hitta lägsta temperatur (visa alla dagar vid delad mintemp)
+        //User story 4. Hitta den dag med lägst temperatur
+        /* Använder public för att metoden ska kunna anropas utanför klassen
+         och void eftersom metoden skriver ut resultatet utan att returnera ett värde. */
+        public void FindLowestTemperature()
+        {
+            // Använder första dagens temperatur som startvärde.
+            int LowestTemp = _temp[0];
+            // Använder foreach eftersom jag endast behöver temperaturernas värden.
+            foreach (int temp in _temp)
+            {
+                // Kontrollerar om temperaturen är lägre än den tidigare lägsta temperaturen.
+                if (temp < LowestTemp)
+                {
+                    // Uppdaterar LowestTemp med den nya lägsta temperaturen.
+                    LowestTemp = temp;
+                }
+            }
+            // Använder en for-loop för att få tillgång till både index och temperatur.
+            for (int i = 0; i < _temp.Length; i++)
+            {
+                // Kontrollerar vilka dagar som har den lägsta temperaturen.
+                if (_temp[i] == LowestTemp)
+                {
+                    // Här Skriver jag ut dagnummer, temperatur och adderar 1 eftersom index börjar på 0.
+                    Console.WriteLine((i + 1) + " maj: " + LowestTemp + " °C");
+                }
+                {
+                    
+                }
+            }
+        }
 
 
         // ==========================================

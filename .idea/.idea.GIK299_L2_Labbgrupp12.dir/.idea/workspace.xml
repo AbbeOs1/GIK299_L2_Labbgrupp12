@@ -34,7 +34,6 @@
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
-    <option name="UPDATE_TYPE" value="REBASE" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -54,61 +53,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000550079628059" />
-      <entry key="MS500" value="1.1406323105861012" />
-      <entry key="S2" value="1.6123803944610906" />
-      <entry key="S5" value="1.8220807222382" />
-      <entry key="S10" value="1.942133386522912" />
-      <entry key="S30" value="3.345033132232786" />
-      <entry key="S60" value="5.492197891516325" />
-      <entry key="M2" value="7.615559189225693" />
-      <entry key="M5" value="10.734273184441193" />
-      <entry key="M10" value="17.841636936371277" />
-      <entry key="M15" value="25.035163650475056" />
-      <entry key="M30" value="42.26431232570778" />
-      <entry key="H1" value="70.98298568963186" />
-      <entry key="H2" value="112.08675430078624" />
-      <entry key="H4" value="152.4572335541954" />
-      <entry key="D1" value="206.7574527964103" />
-      <entry key="W1" value="218.88053308175756" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000958486195979" />
+      <entry key="S5" value="1.0314612711521416" />
+      <entry key="S10" value="1.4051504121589962" />
+      <entry key="S30" value="5.897702964061678" />
+      <entry key="S60" value="11.384144230384084" />
+      <entry key="M2" value="16.61628567168136" />
+      <entry key="M5" value="28.13412000054955" />
+      <entry key="M10" value="50.51320986363731" />
+      <entry key="M15" value="69.6755660886409" />
+      <entry key="M30" value="108.74153289790699" />
+      <entry key="H1" value="155.09687803059555" />
+      <entry key="H2" value="209.54921475483866" />
+      <entry key="H4" value="260.7875179603631" />
+      <entry key="D1" value="329.7687552303432" />
+      <entry key="W1" value="345.2826077784522" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="3.880262658644816E-143" />
-      <entry key="S5" value="1.5618275663801097E-57" />
-      <entry key="S10" value="5.538512684488098E-29" />
-      <entry key="S30" value="6.607429248576426E-10" />
-      <entry key="S60" value="5.114387769129171E-5" />
-      <entry key="M2" value="0.01835328452371961" />
-      <entry key="M5" value="0.7280770865732179" />
-      <entry key="M10" value="2.6840917440949914" />
-      <entry key="M15" value="4.351096013422925" />
-      <entry key="M30" value="7.712199852615707" />
-      <entry key="H1" value="11.955036596433164" />
-      <entry key="H2" value="17.19762242033399" />
-      <entry key="H4" value="22.07366238596563" />
-      <entry key="D1" value="28.384796504210822" />
-      <entry key="W1" value="29.760635281827252" />
+      <entry key="S2" value="3.708877116845896E-188" />
+      <entry key="S5" value="1.0689373920963019E-75" />
+      <entry key="S10" value="3.4669402919811287E-38" />
+      <entry key="S30" value="6.280062229054537E-13" />
+      <entry key="S60" value="2.130087991872146E-6" />
+      <entry key="M2" value="0.0047145996369986004" />
+      <entry key="M5" value="0.5377743974280704" />
+      <entry key="M10" value="2.934090042240752" />
+      <entry key="M15" value="5.527779878195132" />
+      <entry key="M30" value="11.454026585123326" />
+      <entry key="H1" value="18.396325608335655" />
+      <entry key="H2" value="25.834664171351896" />
+      <entry key="H4" value="32.40331039412299" />
+      <entry key="D1" value="40.83474520034389" />
+      <entry key="W1" value="42.67878048099823" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8179479950429925" />
-      <entry key="MS500" value="1.0962485354387024" />
-      <entry key="S2" value="1.5968867795925525" />
-      <entry key="S5" value="1.8151108324494147" />
-      <entry key="S10" value="1.9384225046200376" />
-      <entry key="S30" value="3.342761348984936" />
-      <entry key="S60" value="5.490280032213872" />
-      <entry key="M2" value="7.632164742245346" />
-      <entry key="M5" value="11.45544389128717" />
-      <entry key="M10" value="20.513188506411115" />
-      <entry key="M15" value="29.37254602405615" />
-      <entry key="M30" value="49.964030717502354" />
-      <entry key="H1" value="82.92764683610669" />
-      <entry key="H2" value="129.27622324671663" />
-      <entry key="H4" value="174.52534181007715" />
-      <entry key="D1" value="235.14099335428378" />
-      <entry key="W1" value="248.64097849541346" />
+      <entry key="MS100" value="0.8827029962906549" />
+      <entry key="MS500" value="0.9753554615276419" />
+      <entry key="S2" value="0.9938764767355027" />
+      <entry key="S5" value="1.0289023669777742" />
+      <entry key="S10" value="1.4034109746842278" />
+      <entry key="S30" value="5.895168845091453" />
+      <entry key="S60" value="11.381682690509445" />
+      <entry key="M2" value="16.61908554867844" />
+      <entry key="M5" value="28.665622801471645" />
+      <entry key="M10" value="53.432427762854" />
+      <entry key="M15" value="75.18500703205618" />
+      <entry key="M30" value="120.17667796628625" />
+      <entry key="H1" value="173.47761766185027" />
+      <entry key="H2" value="235.37230879965185" />
+      <entry key="H4" value="293.1832159106353" />
+      <entry key="D1" value="370.6018188002358" />
+      <entry key="W1" value="387.96113479982137" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -197,7 +196,8 @@
     <MESSAGE value="unsaved changes" />
     <MESSAGE value="Lagt till User 1 och skrivit lite i reflektion" />
     <MESSAGE value="Lagt till User story 2 och lagt till ännu ett avsnitt under &quot;Reflektion.md&quot;" />
-    <option name="LAST_COMMIT_MESSAGE" value="Lagt till User story 2 och lagt till ännu ett avsnitt under &quot;Reflektion.md&quot;" />
+    <MESSAGE value="Lägger till user story 3 med eventuella kommentarer och tankar i reflektionsfilen" />
+    <option name="LAST_COMMIT_MESSAGE" value="Lägger till user story 3 med eventuella kommentarer och tankar i reflektionsfilen" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

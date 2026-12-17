@@ -37,20 +37,21 @@ namespace GIK299_L2_Labbgrupp12
                         break;
 
                     case "2":
-                        // 
-                        double medelvärde = weatherData.CalculateAvgValTemp(); // Anropar metoden och sparar det returnerade värdet i variabeln medelvärde.
-                        Console.WriteLine("Medeltemperaturen i maj är: " + medelvärde + " °C"); // Skriver ut medeltemperaturen för användaren.
+                        // Anropar metoden och sparar det returnerade värdet i variabeln medelvärde.
+                        double medelvärde = weatherData.CalculateAvgValTemp(); 
+                        // Skriver ut medeltemperaturen för användaren.
+                        Console.WriteLine("Medeltemperaturen i maj är: " + medelvärde + " °C"); 
                         break;
 
                     case "3":
-                        // TODO (Aso): US 3
+                        
                         // Här anropar jag metoden som uppger dagarna med högst temperatur.
                         weatherData.FindHighestTemperature();
                         break;
 
                     case "4":
-                        // TODO (Aso): US 4
-                        Console.WriteLine("US 4 är inte kopplad ännu.");
+                        // Här anropar jag metoden som uppger dagen/dagarna med lägst temperatur.
+                        weatherData.FindLowestTemperature();
                         break;
                     
                         // TODO (Abshir): US 5

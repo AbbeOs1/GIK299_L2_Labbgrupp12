@@ -12,7 +12,7 @@
 * **User story 1**. Jag valde att använda mig av en public void-metod, eftersom metoden ska kunna anropas utanför klassen och inte behöver returnera något värde. Sedan valde jag att använda mig av en for-loop för att kunna komma åt varje temperatur via index och visa motsvarande dagnummer, vilket är enklare än med en foreach-loop eftersom den inte ger direkt tillgång till index.
 * **User story 2** Jag valde att använda en public double-metod eftersom metoden ska kunna anropas utanför klassen och returnera ett medelvärde med decimaler. Jag använde en foreach-loop eftersom jag endast behövde temperaturernas värden och inte deras index. Därefter dividerade jag summan av temperaturerna med antalet dagar och returnerade medelvärdet, som sedan skrivs ut i Program.cs.
 * **User story 3** Ännu en gång använde jag mig av en public void-metod eftersom metoden ska kunna anropas utanför klassen och inte behöver returnera något värde. Jag använde dessutom en foreach loop tillsammans med en if sats för att hitta den högsta temperaturen. Därefter använde jag en for loop för att få tillgång till index och kunna skriva ut samtliga dagar som hade den högsta temperaturen. Genom att använda två separata loopar kunde jag även hantera situationen ifall flera dagar hade samma högsta temperatur.
-* **User 4** 
+* **User 4** Här körde jag exakt samma koncept som när jag skrev koden för User story 3, tänkte att det var lättast så. Skapade bara en ny metod med ett annat namn och en variabel för att kunna lagra det nya värdet. Det enda som skiljer sig från User 3 var  att jag kontrollerade att temperaturen är lägre än den tidigare lägsta temperaturen (istället för högre).
 
 ---
 
