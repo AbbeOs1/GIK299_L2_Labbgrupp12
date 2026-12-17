@@ -44,7 +44,8 @@ namespace GIK299_L2_Labbgrupp12
 
                     case "3":
                         // TODO (Aso): US 3
-                        Console.WriteLine("US 3 är inte kopplad ännu.");
+                        // Här anropar jag metoden som uppger dagarna med högst temperatur.
+                        weatherData.FindHighestTemperature();
                         break;
 
                     case "4":
@@ -55,7 +56,6 @@ namespace GIK299_L2_Labbgrupp12
                         // TODO (Abshir): US 5
                     case "5":
                         int median = weatherData.CalculateMedian();
-                        Console.WriteLine($"Mediantemperaturen i maj är: {median} °C");
                         break;
                     
                         // TODO (Abshir): US 6

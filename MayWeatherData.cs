@@ -50,7 +50,34 @@ namespace GIK299_L2_Labbgrupp12
             Returnerar sedan det beräknade medelvärdet. */
             return (double)summa / _temp.Length;
         }
-        // TODO (Person A): US 3 – Hitta högsta temperatur (visa alla dagar vid delad maxtemp)
+        // User story 3. Hitta den eller de dagar med högst temperatur
+        /* Använder public för att metoden ska kunna anropas utanför klassen
+         och void eftersom metoden skriver ut resultatet utan att returnera ett värde. */
+        public void FindHighestTemperature()
+        {
+            // Använder första dagens temperatur som startvärde.
+            int HighestTemp = _temp[0];
+            // Använder foreach eftersom jag endast behöver temperaturernas värden.
+            foreach (int temp in _temp)
+            {
+                // Kontrollerar om temperaturen är högre än den tidigare högsta temperaturen.
+                if (temp > HighestTemp)
+                {
+                    // Uppdaterar HighestTemp med den nya högsta temperaturen.
+                    HighestTemp = temp;
+                }
+            }
+            // Använder en for-loop för att få tillgång till både index och temperatur.
+            for (int i = 0; i < _temp.Length; i++)
+            {
+                // Kontrollerar vilka dagar som har den högsta temperaturen.
+                if (_temp[i] == HighestTemp)
+                {
+                    // Här Skriver jag ut dagnummer, temperatur och adderar 1 eftersom index börjar på 0.
+                    Console.WriteLine((i + 1) + " maj: " + HighestTemp + " °C");
+                }
+            }
+        }
         // TODO (Person A): US 4 – Hitta lägsta temperatur (visa alla dagar vid delad mintemp)
 
 
