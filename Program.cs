@@ -54,9 +54,10 @@ namespace GIK299_L2_Labbgrupp12
                         weatherData.FindLowestTemperature();
                         break;
                     
-                        // Hämtar medianvärdet från MayWeatherData utan att ändra originalarrayen.
+                    // Hämtar medianvärdet från MayWeatherData utan att ändra originalarrayen.
                     case "5":
                         int median = weatherData.CalculateMedian();
+                        Console.WriteLine($"Mediantemperaturen i maj är: {median} °C");
                         break;
                     
                         // Anropar metoden som sorterar temperaturer stigande/fallande med bibehållet dagnummer.

@@ -104,9 +104,6 @@ namespace GIK299_L2_Labbgrupp12
                     // Här Skriver jag ut dagnummer, temperatur och adderar 1 eftersom index börjar på 0.
                     Console.WriteLine((i + 1) + " maj: " + LowestTemp + " °C");
                 }
-                {
-                    
-                }
             }
         }
 
@@ -213,13 +210,22 @@ namespace GIK299_L2_Labbgrupp12
         // US 8: Visar temperaturen för en vald dag samt dagen före och dagen efter
         public void DisplaySpecificDayWithNeighbors()
         {
-            Console.Write("Ange vilken dag i maj du vill söka efter (1-31): ");
-            string input = Console.ReadLine();
+            int day = 0;
+            bool validDay = false;
 
-            if (!int.TryParse(input, out int day) || day < 1 || day > _temp.Length)
+            while (!validDay)
             {
-                Console.WriteLine("Ogiltig inmatning. Ange ett heltal mellan 1 och 31.");
-                return;
+                Console.Write("Ange vilken dag i maj du vill söka efter (1-31): ");
+                string input = Console.ReadLine();
+
+                if (int.TryParse(input, out day) && day >= 1 && day <= _temp.Length)
+                {
+                    validDay = true;
+                }
+                else
+                {
+                    Console.WriteLine("Ogiltig inmatning. Ange ett heltal mellan 1 och 31.");
+                }
             }
 
             int index = day - 1; // Konverterar dagnummer (1-31) till arrayindex (0-30)
