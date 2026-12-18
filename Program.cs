@@ -54,27 +54,27 @@ namespace GIK299_L2_Labbgrupp12
                         weatherData.FindLowestTemperature();
                         break;
                     
-                        // TODO (Abshir): US 5
+                        // Hämtar medianvärdet från MayWeatherData utan att ändra originalarrayen.
                     case "5":
                         int median = weatherData.CalculateMedian();
                         break;
                     
-                        // TODO (Abshir): US 6
+                        // Anropar metoden som sorterar temperaturer stigande/fallande med bibehållet dagnummer.
                         case "6":
                             weatherData.SortAndDisplayTemperatures();
                             break;
                         
-                        // TODO (Abshir): US 7
+                        // Filtrerar och visar dagar över ett angivet tröskelvärde (validering sker i metoden).
                         case "7":
                             weatherData.FilterDaysAboveThreshold();
                             break;
                         
-                        // TODO (Abshir): US 8
+                        // Söker en specifik dag (1–31) samt grannar med skydd för 1 och 31 maj.
                         case "8":
                             weatherData.DisplaySpecificDayWithNeighbors();
                             break;
                             
-                        // TODO (Abshir): US 9
+                        // Beräknar och visar vanligast förekommande temperatur (inkl. oavgjort/inga dubbletter).
                         case "9":
                             weatherData.DisplayMostFrequentTemperature();
                             break;
